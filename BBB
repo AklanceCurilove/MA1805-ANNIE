@@ -1,0 +1,15 @@
+function setup() {
+  createCanvas(400,400)
+}
+function draw() {
+  background(65)
+  circle(50,50,50)
+  circle(15,15,15)
+  circle(350,50,50)
+  circle(385,15,15)
+  circle(15,385,15)
+  circle(385,385,15)
+  circle(350,350,50)
+  circle(50,350,50)
+  
+}
